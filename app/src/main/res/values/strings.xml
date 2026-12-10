@@ -1,0 +1,521 @@
+<resources>
+    <string name="app_name">Campus Mesh</string>
+    <string name="app_wordmark">CAMPUS MESH</string>
+    <string name="app_tagline">Chat without internet.</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_chats">Chats</string>
+    <string name="tab_updates">Updates</string>
+    <string name="tab_notes">Notes</string>
+    <string name="tab_nearby">Nearby</string>
+
+    <!-- Mesh Status Pill -->
+    <string name="mesh_pill_active">Mesh active • %1$d nearby • ~%2$d reachable</string>
+    <string name="mesh_pill_sim">Simulator • %1$d nearby • ~%2$d reachable</string>
+    <string name="mesh_pill_paused">Mesh paused • Tap to open radar</string>
+
+    <!-- Demo Banner -->
+    <string name="demo_banner_label">Using demo data</string>
+    <string name="demo_banner_action">Leave demo</string>
+    <string name="demo_restore_action">Restore demo data</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get started</string>
+    <string name="onboarding_page1_title">Chat without internet</string>
+    <string name="onboarding_page1_body">Phones link directly over Bluetooth and Wi-Fi Direct, passing encrypted messages hop-by-hop across campus.</string>
+    <string name="onboarding_page2_title">Send PDF notes in seconds</string>
+    <string name="onboarding_page2_body">Share lecture PDFs, slides, photos and voice notes straight to classmates — zero mobile data used.</string>
+    <string name="onboarding_page3_title">Private by design</string>
+    <string name="onboarding_page3_body">End-to-end encrypted with keys created on your phone. No servers, no phone number, no ads, 100% free.</string>
+
+    <!-- Safety & Rules -->
+    <string name="safety_title">Safety &amp; how the mesh works</string>
+    <string name="safety_subtitle">Honest expectations before you start</string>
+    <string name="safety_rule_1_title">Android-to-Android via Play services</string>
+    <string name="safety_rule_1_body">Works between Android phones with Google Play services. Range per hop is about one room to one building.</string>
+    <string name="safety_rule_2_title">Stronger with more classmates</string>
+    <string name="safety_rule_2_body">Coverage grows as more people install Campus Mesh. Reachability numbers are always estimates. Big files need two phones close together.</string>
+    <string name="safety_rule_3_title">Zero tracking &amp; no automatic location</string>
+    <string name="safety_rule_3_body">Relay phones carry encrypted envelopes they cannot read. Your physical location is never shared automatically.</string>
+    <string name="safety_rule_4_title">Emergency disclaimer</string>
+    <string name="safety_rule_4_body">This does not replace emergency services — call 112 in India or your local emergency number.</string>
+    <string name="safety_accept_button">I understand &amp; continue</string>
+
+    <!-- Setup Flow -->
+    <string name="setup_step_identity">Step 1 of 3 • Your identity</string>
+    <string name="setup_step_permissions">Step 2 of 3 • Permissions</string>
+    <string name="setup_step_discover">Step 3 of 3 • Find people nearby</string>
+    <string name="setup_identity_title">Create your campus profile</string>
+    <string name="setup_identity_subtitle">No phone number or email. Your encryption keys are generated right on this device.</string>
+    <string name="setup_name_label">Display name</string>
+    <string name="setup_name_placeholder">e.g. Uday, Priya, Aarav</string>
+    <string name="setup_about_label">About (optional)</string>
+    <string name="setup_about_placeholder">e.g. CS 3rd Year • Hostel B</string>
+    <string name="setup_pick_photo">Choose photo</string>
+    <string name="setup_remove_photo">Remove photo</string>
+    <string name="setup_avatar_colour">Or pick an avatar colour</string>
+    <string name="setup_friend_code_preview">Your Friend Code</string>
+    <string name="setup_continue">Continue</string>
+    <string name="setup_generating_keys">Generating Ed25519 &amp; X25519 keys…</string>
+
+    <!-- Permissions Setup -->
+    <string name="perm_nearby_title">Nearby devices</string>
+    <string name="perm_nearby_why">Campus Mesh uses Bluetooth and Wi-Fi Direct to discover classmates nearby and relay encrypted messages. No internet or GPS tracking is used.</string>
+    <string name="perm_notifications_title">Notifications</string>
+    <string name="perm_notifications_why">Shows new messages, PDF arrivals, and the quiet status notification that keeps the mesh alive in the background.</string>
+    <string name="perm_mic_title">Microphone (later)</string>
+    <string name="perm_mic_why">We will only ask for microphone permission the first time you record a voice note.</string>
+    <string name="perm_battery_title">Battery tip for %1$s</string>
+    <string name="perm_allow">Allow</string>
+    <string name="perm_granted">Allowed</string>
+    <string name="perm_open_settings">Open Settings</string>
+    <string name="perm_skip_for_now">Skip for now</string>
+    <string name="perm_denied_hint">Permission denied. You can still explore Simulator mode or enable it in Android Settings anytime.</string>
+    <string name="perm_battery_button">Battery settings</string>
+
+    <!-- Discover Setup Step -->
+    <string name="discover_title">Scanning for classmates…</string>
+    <string name="discover_found_title">First peer spotted!</string>
+    <string name="discover_subtitle">Scanning Bluetooth &amp; Wi-Fi Direct for nearby Campus Mesh phones — or try the built-in Simulator.</string>
+    <string name="discover_first_peer_badge">Found %1$s • %2$s</string>
+    <string name="discover_start_chatting">Start chatting</string>
+    <string name="discover_skip">Skip to chats</string>
+
+    <!-- Chat List -->
+    <string name="search_chats_hint">Search chats, people, notes…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_unread">Unread</string>
+    <string name="filter_groups">Groups</string>
+    <string name="filter_notes">Notes</string>
+    <string name="archived_chats">Archived (%1$d)</string>
+    <string name="new_chat_fab">New chat</string>
+    <string name="chat_empty_title">No conversations yet</string>
+    <string name="chat_empty_body">Tap New chat to add a classmate by Friend Code or QR, or open the Nearby radar to see people in range.</string>
+    <string name="chat_search_empty">No chats match \"%1$s\"</string>
+    <string name="action_pin">Pin</string>
+    <string name="action_unpin">Unpin</string>
+    <string name="action_mute">Mute</string>
+    <string name="action_unmute">Unmute</string>
+    <string name="action_archive">Archive</string>
+    <string name="action_unarchive">Unarchive</string>
+    <string name="action_undo">Undo</string>
+    <string name="snackbar_pinned">Chat pinned</string>
+    <string name="snackbar_unpinned">Chat unpinned</string>
+    <string name="snackbar_muted">Notifications muted</string>
+    <string name="snackbar_unmuted">Notifications unmuted</string>
+    <string name="snackbar_archived">Chat archived</string>
+    <string name="snackbar_unarchived">Chat moved back to inbox</string>
+    <string name="snackbar_copied">Copied to clipboard</string>
+
+    <!-- Chat Screen -->
+    <string name="status_nearby_now">nearby now</string>
+    <string name="status_via_hops">via %1$d hops</string>
+    <string name="status_last_seen">last seen %1$s</string>
+    <string name="status_typing">typing…</string>
+    <string name="status_channel">verified channel • %1$d followers</string>
+    <string name="status_group_members">%1$d members • %2$d nearby</string>
+    <string name="composer_placeholder">Message over mesh…</string>
+    <string name="composer_replying_to">Replying to %1$s</string>
+    <string name="composer_send">Send</string>
+    <string name="composer_attach">Attach</string>
+    <string name="pinned_message_label">Pinned message</string>
+    <string name="unread_divider">Unread messages</string>
+    <string name="forwarded_label">Forwarded</string>
+    <string name="edited_label">edited</string>
+    <string name="in_chat_search_hint">Search in chat…</string>
+    <string name="attach_contact_card">Share my Friend Code card</string>
+    <string name="attach_simulator_reply">Simulate peer reply</string>
+    <string name="attach_phase_note">All attachments travel offline over Bluetooth &amp; Wi-Fi Direct with end-to-end encryption.</string>
+
+    <!-- Message Actions & Info -->
+    <string name="msg_action_reply">Reply</string>
+    <string name="msg_action_copy">Copy</string>
+    <string name="msg_action_star">Star</string>
+    <string name="msg_action_unstar">Unstar</string>
+    <string name="msg_action_info">Message info</string>
+    <string name="msg_action_delete_me">Delete for me</string>
+    <string name="msg_info_title">Message info</string>
+    <string name="msg_info_status">Delivery state</string>
+    <string name="msg_info_path">Mesh relay path</string>
+    <string name="msg_info_sent_at">Created</string>
+    <string name="msg_info_encryption">End-to-end encrypted (X25519 + Ed25519)</string>
+    <string name="delivery_queued">Queued — will send when someone is in range</string>
+    <string name="delivery_sent_mesh">Sent into the mesh</string>
+    <string name="delivery_delivered">Delivered to recipient</string>
+    <string name="delivery_read">Read</string>
+
+    <!-- New Chat / Add Contact -->
+    <string name="new_chat_title">Start a mesh chat</string>
+    <string name="add_by_code_label">Enter Friend Code</string>
+    <string name="add_by_code_placeholder">e.g. PRIYA-8M2K</string>
+    <string name="add_by_code_button">Add &amp; chat</string>
+    <string name="add_by_code_invalid">Enter a valid code like NAME-4K2M</string>
+    <string name="show_my_qr_button">Show my QR &amp; Friend Code</string>
+    <string name="nearby_peers_header">People nearby right now</string>
+
+    <!-- Profile, Identity & Security -->
+    <string name="profile_title">Profile &amp; Identity</string>
+    <string name="profile_edit_save">Save profile</string>
+    <string name="profile_saved">Profile updated</string>
+    <string name="profile_qr_hint">Friends scan this QR in person or enter your Friend Code to add you with zero servers.</string>
+    <string name="profile_copy_code">Copy code</string>
+    <string name="profile_keys_title">Device cryptography</string>
+    <string name="profile_ed25519_label">Ed25519 signing fingerprint</string>
+    <string name="profile_x25519_label">X25519 HPKE encryption fingerprint</string>
+    <string name="profile_device_id_label">Short mesh endpoint ID</string>
+    <string name="profile_keystore_backed">Protected by Android Keystore</string>
+    <string name="profile_keystore_local">Protected in private app storage</string>
+    <string name="verify_security_title">Verify security code</string>
+    <string name="verify_security_subtitle">Compare these 60 digits or scan in person with %1$s to confirm end-to-end encryption.</string>
+    <string name="verify_mark_verified">Verified in person</string>
+    <string name="verify_mark_button">Mark as verified</string>
+
+    <!-- Appearance & Settings -->
+    <string name="settings_title">Appearance &amp; Settings</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">Follow phone</string>
+    <string name="theme_dark">Midnight Campus</string>
+    <string name="theme_light">Campus Daylight</string>
+    <string name="settings_text_size">Chat text size</string>
+    <string name="text_size_small">Compact</string>
+    <string name="text_size_default">Default</string>
+    <string name="text_size_large">Large</string>
+    <string name="settings_wallpaper">Chat wallpaper</string>
+    <string name="wallpaper_grid">Midnight Grid</string>
+    <string name="wallpaper_constellation">Constellation</string>
+    <string name="wallpaper_minimal">Clean Canvas</string>
+    <string name="settings_reduce_motion">Reduce animations</string>
+    <string name="settings_reduce_motion_desc">Tone down radar pulses and bubble springs</string>
+    <string name="settings_demo_section">Demo data &amp; Simulator</string>
+    <string name="settings_danger_zone">Reset device identity</string>
+    <string name="settings_delete_all">Delete everything</string>
+    <string name="settings_delete_confirm_title">Delete all keys and messages?</string>
+    <string name="settings_delete_confirm_body">This permanently removes your Ed25519/X25519 keys, Friend Code, chats, and local data from this phone.</string>
+    <string name="settings_delete_confirm_button">Delete everything</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+
+    <!-- Nearby Radar & Simulator -->
+    <string name="nearby_radar_tab">Radar</string>
+    <string name="nearby_list_tab">List</string>
+    <string name="nearby_you_node">YOU</string>
+    <string name="nearby_hop_ring">Hop %1$d</string>
+    <string name="nearby_reachability_estimate">~%1$d reachable (est.)</string>
+    <string name="nearby_direct_count">%1$d direct</string>
+    <string name="nearby_open_simulator">Simulator</string>
+    <string name="simulator_title">Mesh Simulator</string>
+    <string name="simulator_subtitle">Virtual campus network for testing multi-hop delivery without extra phones</string>
+    <string name="simulator_running">Running</string>
+    <string name="simulator_paused">Paused</string>
+    <string name="simulator_nodes_label">Virtual phones: %1$d</string>
+    <string name="simulator_speed_label">Walking speed: %1$s</string>
+    <string name="simulator_inject_wave">Send test packet wave</string>
+    <string name="simulator_inject_reply">Simulate incoming message</string>
+    <string name="simulator_stats_relayed">Packets relayed</string>
+    <string name="simulator_stats_avg_hops">Avg hops</string>
+    <string name="simulator_stats_links">Active links</string>
+
+    <!-- Updates & Notes Preview Shells -->
+    <string name="updates_channels_header">Campus Channels</string>
+    <string name="updates_status_header">24h Status Updates</string>
+    <string name="notes_folders_header">Subject Folders</string>
+    <string name="notes_recent_header">Recent PDF Notes</string>
+    <string name="notes_photos_to_pdf">Photos → PDF</string>
+    <string name="notes_phase4_hint">Built-in PDF reader, Photos → PDF scanner, and SHA-256 verified mesh transfers are ready offline.</string>
+    <string name="updates_phase5_hint">Ed25519 verified channels, 24h campus status, and Priority-100 SOS are live over the mesh.</string>
+
+    <!-- Phase 2: Mesh Core, Foreground Service & Power Settings -->
+    <string name="mesh_notif_channel_name">Campus Mesh Radio</string>
+    <string name="mesh_notif_channel_desc">Keeps offline Bluetooth and Wi-Fi Direct mesh links active in the background.</string>
+    <string name="mesh_notif_title">Campus Mesh active</string>
+    <string name="mesh_notif_connected">Connected to %1$d nearby • ~%2$d reachable</string>
+    <string name="mesh_notif_scanning">Scanning for classmates nearby…</string>
+    <string name="mesh_notif_resume_title">Tap to resume Campus Mesh</string>
+    <string name="mesh_notif_resume_body">Your phone restarted. Tap to turn offline mesh messaging back on.</string>
+    <string name="mesh_notif_stop_action">Pause</string>
+
+    <string name="mesh_live_pill">Connected to %1$d nearby • ~%2$d reachable</string>
+    <string name="mesh_live_scanning_pill">Mesh scanning • 0 nearby</string>
+    <string name="mesh_source_live">Live Radio</string>
+    <string name="mesh_source_sim">Simulator</string>
+
+    <string name="settings_mesh_power_title">Help the mesh &amp; power</string>
+    <string name="settings_mesh_service_toggle">Background mesh radio</string>
+    <string name="settings_mesh_service_desc">Advertise and discover nearby classmates with low-power BLE</string>
+    <string name="settings_relay_mode_label">Relay encrypted messages for others</string>
+    <string name="relay_mode_off">Off</string>
+    <string name="relay_mode_charging">While charging</string>
+    <string name="relay_mode_always">Always</string>
+    <string name="settings_relay_cap_label">Relay storage cap: %1$d MB</string>
+    <string name="settings_max_links_label">Active neighbor links: %1$d</string>
+    <string name="settings_boot_resume">Resume after reboot</string>
+    <string name="settings_boot_resume_desc">Automatically restart mesh or show a tap-to-resume alert after reboot</string>
+    <string name="settings_mesh_stats_summary">Outbox: %1$d • Relay store: %2$d (%3$s) • Dedupe: %4$d</string>
+
+    <!-- Hardware & Play Services Health Fix Card -->
+    <string name="health_fix_title">Mesh radio needs attention</string>
+    <string name="health_issue_play_services">Google Play services required for Nearby Connections</string>
+    <string name="health_fix_play_services">Update Play services</string>
+    <string name="health_issue_bluetooth_off">Bluetooth is turned off</string>
+    <string name="health_fix_bluetooth">Turn on Bluetooth</string>
+    <string name="health_issue_wifi_off">Wi-Fi is turned off (needed for faster P2P links)</string>
+    <string name="health_fix_wifi">Open Wi-Fi</string>
+    <string name="health_issue_permissions">Nearby devices permission missing</string>
+    <string name="health_fix_permissions">Grant permission</string>
+    <string name="health_all_good">Radio ready • BLE low-power active</string>
+
+    <!-- Phase 3: Messaging, Voice Notes, Photos, View-Once, Requests, Starred, Notifications -->
+    <string name="msg_requests_banner_title">Message requests (%1$d)</string>
+    <string name="msg_requests_banner_desc">Messages from students not yet in your contacts</string>
+    <string name="msg_requests_screen_title">Message requests</string>
+    <string name="msg_requests_empty">No pending message requests</string>
+    <string name="msg_request_card_title">%1$s wants to message you</string>
+    <string name="msg_request_card_desc">This student is not in your contacts yet. Their messages are end-to-end encrypted, and you can accept, block, or report them.</string>
+    <string name="msg_request_accept">Accept</string>
+    <string name="msg_request_block">Block</string>
+    <string name="msg_request_report">Report &amp; block</string>
+    <string name="msg_request_blocked_toast">Contact blocked — future packets will be dropped</string>
+    <string name="msg_request_reported_toast">Reported locally and blocked on this device</string>
+    <string name="msg_request_accepted_toast">Added to your contacts</string>
+
+    <string name="scan_qr_button">Scan QR</string>
+    <string name="scan_qr_unavailable">QR scanner unavailable — paste Friend Code or QR link instead</string>
+    <string name="scan_qr_invalid">Not a valid Campus Mesh QR code</string>
+    <string name="scan_qr_added">Added %1$s (%2$s)</string>
+
+    <string name="attach_photo_gallery">Photo from gallery</string>
+    <string name="attach_photo_camera">Take a photo</string>
+    <string name="attach_voice_note">Record voice note</string>
+    <string name="photo_preview_title">Send photo</string>
+    <string name="photo_caption_hint">Add a caption (optional)</string>
+    <string name="photo_view_once_toggle">View once</string>
+    <string name="photo_view_once_desc">Photo disappears after opening and blocks screenshots</string>
+    <string name="photo_view_once_badge">View once photo • Tap to open</string>
+    <string name="photo_view_once_opened">Opened</string>
+    <string name="photo_view_once_notice">Screenshots are blocked while viewing this photo. It will be removed when you close it.</string>
+    <string name="photo_camera_denied">Camera permission is needed to take a photo</string>
+
+    <string name="voice_recording_hint">Recording voice note…</string>
+    <string name="voice_record_cancel">Cancel</string>
+    <string name="voice_record_send">Send</string>
+    <string name="voice_mic_denied">Microphone permission is needed for voice notes</string>
+    <string name="voice_note_label">Voice note</string>
+    <string name="voice_speed_cd">Change playback speed</string>
+    <string name="voice_play_cd">Play voice note</string>
+    <string name="voice_pause_cd">Pause voice note</string>
+    <string name="cd_record_voice">Record voice note</string>
+    <string name="cd_open_camera">Take a photo</string>
+
+    <string name="msg_action_forward">Forward</string>
+    <string name="msg_action_edit">Edit</string>
+    <string name="msg_action_delete_everyone">Delete for everyone</string>
+    <string name="msg_edited_tag">Edited</string>
+    <string name="msg_forwarded_tag">Forwarded</string>
+    <string name="msg_deleted_placeholder">This message was deleted</string>
+    <string name="msg_edit_title">Edit message</string>
+    <string name="msg_edit_hint">Messages can be edited within 15 minutes</string>
+    <string name="msg_edit_save">Save</string>
+    <string name="forward_sheet_title">Forward to…</string>
+    <string name="snackbar_forwarded">Forwarded to %1$s</string>
+    <string name="snackbar_deleted_everyone">Deleted for everyone</string>
+    <string name="snackbar_edited">Message updated</string>
+
+    <string name="starred_title">Starred messages</string>
+    <string name="starred_empty_title">No starred messages yet</string>
+    <string name="starred_empty_body">Long-press any message in a chat and tap Star to keep important exam dates, room numbers, or notes here.</string>
+
+    <string name="settings_read_receipts">Read receipts</string>
+    <string name="settings_read_receipts_desc">Show coloured double-ticks when you read messages</string>
+    <string name="settings_notifications_permission">Message notifications</string>
+    <string name="settings_notifications_permission_desc">Allow message alerts with inline reply from the shade</string>
+
+    <string name="notif_messages_channel_name">Messages</string>
+    <string name="notif_messages_channel_desc">Incoming Campus Mesh messages with quick inline reply</string>
+    <string name="notif_action_reply">Reply</string>
+    <string name="notif_reply_hint">Type a mesh reply…</string>
+    <string name="sim_message_request_action">Simulate message request</string>
+
+    <!-- Phase 4: PDF Notes Library, Built-in PDF Viewer, Photos to PDF & Document Transfers -->
+    <string name="notes_search_hint">Search PDF notes, subjects, senders…</string>
+    <string name="notes_import_file">Import PDF / file</string>
+    <string name="notes_photos_to_pdf_sub">Scan whiteboard or notebook pages into a crisp A4 PDF</string>
+    <string name="notes_all_subjects">All</string>
+    <string name="notes_empty_title">No study notes yet</string>
+    <string name="notes_empty_body">Import a PDF or document, or use Photos → PDF to capture lecture boards and share them offline.</string>
+    <string name="notes_action_open">Open</string>
+    <string name="notes_action_send_chat">Send to chat</string>
+    <string name="notes_action_move_subject">Move to subject</string>
+    <string name="notes_action_delete">Delete note</string>
+    <string name="notes_move_subject_title">Move to subject folder</string>
+    <string name="notes_custom_subject_hint">Or type a custom subject (e.g. CS-302)</string>
+    <string name="notes_send_to_chat_title">Send note to chat</string>
+    <string name="notes_sim_receive_pdf">Simulate incoming PDF note</string>
+    <string name="notes_imported_toast">Saved to Notes library</string>
+    <string name="notes_sent_toast">Sent \"%1$s\" to %2$s</string>
+    <string name="notes_import_failed">Could not import file (max 50 MB)</string>
+    <string name="notes_bookmarks_count">%1$d bookmarked</string>
+
+    <string name="pdf_viewer_page_counter">Page %1$d / %2$d</string>
+    <string name="pdf_viewer_night_mode">Night study mode</string>
+    <string name="pdf_viewer_bookmark_page">Bookmark page</string>
+    <string name="pdf_viewer_open_external">Open in other app</string>
+    <string name="pdf_viewer_bookmarked_pages">Bookmarked pages</string>
+    <string name="pdf_viewer_zoom_hint">Pinch or double-tap to zoom</string>
+    <string name="pdf_viewer_error">Could not open PDF file</string>
+    <string name="pdf_viewer_prev_page">Previous page</string>
+    <string name="pdf_viewer_next_page">Next page</string>
+
+    <string name="p2p_pdf_title">Photos → PDF</string>
+    <string name="p2p_pdf_add_gallery">Pick photos</string>
+    <string name="p2p_pdf_add_camera">Camera</string>
+    <string name="p2p_pdf_doc_title_label">PDF title</string>
+    <string name="p2p_pdf_doc_title_hint">e.g. Week 4 DSA Whiteboard</string>
+    <string name="p2p_pdf_subject_label">Subject folder</string>
+    <string name="p2p_pdf_enhance_whiteboard">Whiteboard contrast boost</string>
+    <string name="p2p_pdf_enhance_whiteboard_desc">Sharpens ink and brightens board or notebook paper</string>
+    <string name="p2p_pdf_also_send_label">Also send to a chat (optional)</string>
+    <string name="p2p_pdf_save_only">Save to Notes only</string>
+    <string name="p2p_pdf_create_button">Create PDF (%1$d pages)</string>
+    <string name="p2p_pdf_creating">Building PDF…</string>
+    <string name="p2p_pdf_empty_hint">Add photos from your gallery or camera, then reorder or rotate pages before creating your PDF.</string>
+    <string name="p2p_pdf_page_label">Page %1$d</string>
+    <string name="p2p_pdf_rotate_cd">Rotate page 90 degrees</string>
+    <string name="p2p_pdf_move_up_cd">Move page earlier</string>
+    <string name="p2p_pdf_move_down_cd">Move page later</string>
+    <string name="p2p_pdf_remove_cd">Remove page</string>
+
+    <string name="attach_document_file">PDF or any document</string>
+    <string name="attach_photos_to_pdf">Photos → PDF scanner</string>
+    <string name="transfer_pause">Pause</string>
+    <string name="transfer_resume">Resume</string>
+    <string name="transfer_retry">Retry</string>
+    <string name="transfer_open_pdf">Open PDF</string>
+    <string name="transfer_open_file">Open file</string>
+
+    <!-- Phase 5: Groups, Polls, Verified Channels, 24h Status, Disappearing Messages & SOS -->
+    <string name="new_group_button">New encrypted group</string>
+    <string name="create_group_title">New encrypted group</string>
+    <string name="create_group_subtitle">Messages and polls are protected with AES-256-GCM. Relay phones cannot read them.</string>
+    <string name="group_name_label">Group name</string>
+    <string name="group_name_hint">e.g. CS-301 Exam Prep</string>
+    <string name="group_desc_label">Description (optional)</string>
+    <string name="group_desc_hint">e.g. Notes, polls &amp; lab deadlines</string>
+    <string name="group_pick_members">Add members from contacts</string>
+    <string name="group_create_cta">Create group</string>
+    <string name="group_info_title">Group info</string>
+    <string name="group_e2ee_badge">AES-256-GCM end-to-end encrypted</string>
+    <string name="group_invite_qr_title">Invite classmates via QR</string>
+    <string name="group_invite_qr_desc">Share in person so only trusted classmates get the AES-256 group key.</string>
+    <string name="group_copy_invite">Copy invite link</string>
+    <string name="group_members_header">Members (%1$d)</string>
+    <string name="group_add_member">Add member</string>
+    <string name="group_remove_rotate">Remove &amp; rotate key</string>
+    <string name="group_key_rotated_toast">Member removed &amp; AES-256 group key rotated</string>
+    <string name="group_leave_button">Leave group</string>
+    <string name="group_leave_confirm_title">Leave this group?</string>
+    <string name="group_leave_confirm_body">You will stop receiving messages from this group and its local chat history will be deleted.</string>
+
+    <string name="attach_create_poll">Create poll</string>
+    <string name="poll_dialog_title">Create group poll</string>
+    <string name="poll_question_label">Question</string>
+    <string name="poll_question_hint">e.g. Library study session time?</string>
+    <string name="poll_option_hint">Option %1$d</string>
+    <string name="poll_add_option">Add option</string>
+    <string name="poll_allow_multiple">Allow multiple answers</string>
+    <string name="poll_send_button">Send poll</string>
+    <string name="poll_votes_count">%1$d vote(s)</string>
+
+    <string name="disappearing_title">Disappearing messages</string>
+    <string name="disappearing_subtitle">New messages in this chat automatically erase after the chosen timer.</string>
+    <string name="disappearing_off">Off</string>
+    <string name="disappearing_1h">1 hour</string>
+    <string name="disappearing_1d">1 day</string>
+    <string name="disappearing_7d">7 days</string>
+    <string name="disappearing_active_chip">Disappearing: %1$s</string>
+
+    <string name="channel_create_button">Create channel</string>
+    <string name="channel_create_title">Create verified channel</string>
+    <string name="channel_create_desc">One-to-many broadcast signed by your Ed25519 key. Anyone on campus can verify posts are authentic.</string>
+    <string name="channel_name_label">Channel name</string>
+    <string name="channel_name_hint">e.g. Robotics Club Updates</string>
+    <string name="channel_desc_label">About this channel</string>
+    <string name="channel_desc_hint">e.g. Lab timings, competitions &amp; notices</string>
+    <string name="channel_follow">Follow</string>
+    <string name="channel_following">Following</string>
+    <string name="channel_readonly_banner">Verified broadcast channel • Only the creator can post</string>
+    <string name="channel_share_qr">Share channel QR</string>
+    <string name="channel_verified_tag">Ed25519 Verified</string>
+
+    <string name="status_my_status">My status</string>
+    <string name="status_add_hint">Share a 24h update</string>
+    <string name="status_composer_title">Post 24-hour status</string>
+    <string name="status_composer_hint">What is happening on campus? Disappears automatically after 24 hours.</string>
+    <string name="status_add_photo">Add photo</string>
+    <string name="status_post_button">Post to mesh</string>
+    <string name="status_reply_dm">Reply in chat</string>
+    <string name="status_posted_toast">24h status broadcast to campus mesh</string>
+
+    <string name="sos_section_title">Campus Emergency SOS</string>
+    <string name="sos_button_label">Broadcast Campus SOS</string>
+    <string name="sos_sim_button">Simulate incoming SOS</string>
+    <string name="sos_dialog_title">Broadcast Campus SOS</string>
+    <string name="sos_disclaimer">IMPORTANT: Campus Mesh does NOT replace emergency services. In any life-threatening emergency, call 112 (India) or your local emergency number immediately.</string>
+    <string name="sos_category_label">Alert type</string>
+    <string name="sos_location_label">Your location (typed manually — no GPS)</string>
+    <string name="sos_location_hint">e.g. Hostel B 2nd floor, or Central Library East</string>
+    <string name="sos_message_label">What help is needed?</string>
+    <string name="sos_message_hint">Describe the situation clearly…</string>
+    <string name="sos_confirm_checkbox">I understand this broadcasts at highest priority to nearby Campus Mesh phones and does not call 112.</string>
+    <string name="sos_send_button">Send Priority SOS</string>
+    <string name="sos_acknowledge">Acknowledge</string>
+    <string name="sos_active_banner">ACTIVE SOS (%1$s) from %2$s</string>
+    <string name="sos_sent_toast">Priority-100 SOS broadcast into the mesh</string>
+
+    <!-- Phase 6: Encrypted Backup & Restore, OEM Battery Guide & Diagnostics -->
+    <string name="backup_screen_title">Encrypted Backup &amp; Restore</string>
+    <string name="backup_zero_cloud_title">100% offline • Zero cloud</string>
+    <string name="backup_zero_cloud_desc">Exports your Ed25519/X25519 identity keys, contacts, chats, groups, and study notes into a passphrase-locked file.</string>
+    <string name="backup_export_title">Create encrypted backup</string>
+    <string name="backup_export_desc">Save an encrypted .cmeshbak file on your phone or send it directly to your new phone over Nearby Connections.</string>
+    <string name="backup_passphrase_label">Backup passphrase</string>
+    <string name="backup_passphrase_hint">At least 8 characters</string>
+    <string name="backup_confirm_passphrase_label">Confirm passphrase</string>
+    <string name="backup_save_file_cta">Save .cmeshbak file to phone</string>
+    <string name="backup_send_nearby_cta">Send to new phone via Nearby (%1$d connected)</string>
+    <string name="backup_restore_title">Restore from backup</string>
+    <string name="backup_restore_desc">Enter your backup passphrase first, then pick your .cmeshbak file to restore your exact Friend Code and chats.</string>
+    <string name="backup_restore_passphrase_label">Passphrase to unlock backup</string>
+    <string name="backup_pick_file_cta">Choose .cmeshbak file &amp; restore</string>
+    <string name="backup_nearby_ready_title">Encrypted backup received from %1$s</string>
+    <string name="backup_nearby_ready_desc">Enter the passphrase you used on your old phone below, then tap Unlock &amp; restore.</string>
+    <string name="backup_unlock_restore">Unlock &amp; restore</string>
+    <string name="backup_nearby_picker_title">Send backup to connected phone</string>
+    <string name="backup_nearby_picker_desc">Select your new phone running Campus Mesh nearby. Transfer stays encrypted with your passphrase.</string>
+    <string name="backup_nearby_no_peers">No Campus Mesh phone is directly connected right now. Open Campus Mesh on your new phone nearby and wait a few seconds for it to connect.</string>
+
+    <string name="settings_backup_section">Backup &amp; phone transfer</string>
+    <string name="settings_backup_desc">Export your identity keys, chats, and notes to a passphrase-encrypted file or transfer directly via Nearby.</string>
+    <string name="settings_backup_open_cta">Open Encrypted Backup &amp; Restore</string>
+    <string name="settings_backup_pending_badge">Backup received via Nearby — tap to restore</string>
+    <string name="settings_battery_section">Battery &amp; background reliability</string>
+    <string name="settings_battery_open">Battery settings</string>
+    <string name="settings_app_info_open">App info</string>
+    <string name="settings_diagnostics_section">Offline &amp; security diagnostics</string>
+    <string name="settings_diag_zero_internet">Zero-Internet verified • No INTERNET permission in APK</string>
+    <string name="settings_diag_counters">Relayed: %1$d • Dropped: %2$d • Direct links: %3$d</string>
+    <string name="settings_compact_storage_cta">Prune expired &amp; compact storage</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_profile_qr">Open my profile and QR code</string>
+    <string name="cd_mesh_status">Open Nearby mesh radar</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_attach">Open attachments</string>
+    <string name="cd_close_search">Close search</string>
+    <string name="cd_qr_code">Scannable Campus Mesh QR code</string>
+    <string name="cd_avatar">Avatar for %1$s</string>
+</resources>

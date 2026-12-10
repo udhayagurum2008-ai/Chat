@@ -1,0 +1,6 @@
+{
+  "name": "Campus Mesh",
+  "description": "Offline peer-to-peer campus messenger over Bluetooth and Wi-Fi Direct mesh relay — no internet, no phone number, no servers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
